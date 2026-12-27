@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+*.spec
+.venv/
+venv/
+config/
+AppDataInspector_whitelist.json
+*.log

@@ -1,0 +1,2 @@
+# Opcional pero recomendado para detección más precisa de procesos activos y rutas en ejecución
+psutil>=5.9.0
